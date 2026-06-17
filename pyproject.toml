@@ -1,0 +1,22 @@
+[project]
+name = "wasde-warehouse"
+version = "0.1.0"
+description = "Build a local DuckDB warehouse of USDA WASDE agricultural supply/demand estimates from the public ESMIS archive. No API key required."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "Daniel Damiao" }]
+dependencies = ["duckdb", "pandas", "requests", "lxml"]
+
+[project.optional-dependencies]
+dev = ["ruff"]
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["wasde*"]
+
+[tool.ruff]
+line-length = 88

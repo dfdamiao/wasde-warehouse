@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.ruff_cache/
+.pytest_cache/
+
+# Local config + database + downloaded reports
+config.json
+*.duckdb
+*.db
+/data/
+/logs/
+/cache/
+# the tool writes downloads/progress under the package dir at runtime
+wasde/data/
+wasde/logs/
+
+# env
+.env
+.venv/
+venv/
+.DS_Store

@@ -1,0 +1,5 @@
+{
+  "database": {
+    "duckdb_path": "./wasde_data.db"
+  }
+}
