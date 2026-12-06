@@ -1,5 +1,7 @@
 # wasde-warehouse
 
+> **Not maintained.** This repository is no longer maintained (December 2026). The code stays available as-is for reference; issues and pull requests are not monitored.
+
 Build your own local **USDA WASDE** agricultural supply/demand database in
 DuckDB, downloaded straight from the public USDA ESMIS archive. **No API key
 required.** Covers US and World estimates for corn, wheat, soybeans, rice,
